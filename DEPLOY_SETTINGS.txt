@@ -1,0 +1,7 @@
+Cloudflare ayarları:
+Build command: npm run build
+Deploy command: npx wrangler deploy
+Build output directory: boş bırak
+Root directory / Path: boş bırak veya /
+
+Not: Bu proje static export olarak ./out klasörüne build alır. wrangler.toml içinde [assets] directory = ./out ayarlıdır.
